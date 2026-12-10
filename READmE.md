@@ -1,144 +1,104 @@
-# Hi, I'm Tushar Kadam 👋
+&#x20;\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=180&section=header&text=TUSHAR%20KADAM&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=Mobile%20Application%20Developer%20%7C%20React%20Native%20Engineer&descSize=16&descAlignY=70&descColor=A5B4FC](https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=180&section=header&text=TUSHAR%20KADAM&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=Mobile%20Application%20Developer%20%7C%20React%20Native%20Engineer&descSize=16&descAlignY=70&descColor=A5B4FC)" width="100%" />
+\</p>
 
-### Mobile Application Developer | React Native | Full-Stack Development | AI-Assisted Engineering
+\<p align="center">
+&#x20; \<a href="[https://tushar-kadam-n.github.io/](https://tushar-kadam-n.github.io/)">PORTFOLIO\</a>
+&#x20; \&nbsp; • \&nbsp;
+&#x20; \<a href="[https://linkedin.com/in/tushar-kadam-n](https://linkedin.com/in/tushar-kadam-n)">LINKEDIN\</a>
+&#x20; \&nbsp; • \&nbsp;
+&#x20; \<a href="mailto\:tushar.kadam.n\@gmail.com">EMAIL\</a>
+\</p>
 
-I'm a software developer with approximately 2 years of professional experience in building cross-platform mobile applications using **React Native, JavaScript and TypeScript**.
-
-My experience includes working on production CRM applications, developing reusable components, implementing offline-first functionality, integrating REST APIs and native mobile capabilities, and improving application performance.
-
-Alongside mobile development, I have been building full-stack applications using **Java, Spring Boot, Python, FastAPI, React and PostgreSQL**.
-
-I also have hands-on experience incorporating **AI coding assistants into software development workflows**, using them for implementation, debugging, code analysis, refactoring and testing, while reviewing and validating the generated solutions.
-
----
-
-## 🛠️ Technical Skills
-
-**Mobile Development**
-
-- React Native
-- JavaScript
-- TypeScript
-- React Native Navigation
-- Redux
-
-**State Management & Data**
-
-- Redux
-- React Query
-- Realm
-- PostgreSQL
-- MySQL
-
-**Backend Development**
-
-- Java
-- Spring Boot
-- Python
-- FastAPI
-- REST API Integration
-- SQLAlchemy
-
-**Frontend Development**
-
-- React
-- TypeScript
-- JavaScript
-- HTML
-- CSS
-
-**AI-Assisted Development**
-
-- AI-powered coding assistants
-- Prompt-driven development
-- AI-assisted debugging and code analysis
-- Code generation and refactoring
-- Test generation and validation
-- Reviewing and improving AI-generated code
-
-**Tools & Platforms**
-
-- Git & GitHub
-- Postman
-- Swagger
-- GitHub Actions
-- Vite
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1500&color=818CF8&center=true&vCenter=true&width=600&lines=Building+mobile+experiences;Engineering+reliable+software;Exploring+full-stack+development](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1500&color=818CF8&center=true&vCenter=true&width=600&lines=Building+mobile+experiences;Engineering+reliable+software;Exploring+full-stack+development)" alt="Introduction" />
+\</p>
 
 ---
 
-## 💼 Professional Experience
+## ABOUT
+
+I'm a software developer with **2 years of professional experience**, primarily focused on building and maintaining mobile applications using React Native and TypeScript.
+
+My work involves production application development, API integration, offline-first functionality, state management and performance optimization. I'm also expanding into backend and full-stack engineering with Java, Spring Boot and Python.
+
+- Building production-grade mobile applications.
+- Working with complex application workflows and integrations.
+- Exploring backend architecture and full-stack development.
+- Using AI-assisted development for implementation, debugging and problem-solving, with a focus on understanding and validating the code.
+
+## TECHNOLOGIES
+
+**Mobile & Frontend**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,js,ts,html,css,vite,tailwind](https://skillicons.dev/icons?i=react,js,ts,html,css,vite,tailwind)" />
+\</p>
+
+**Backend & Databases**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,mysql](https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,mysql)" />
+\</p>
+
+**Tools & Engineering**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode](https://skillicons.dev/icons?i=git,github,postman,vscode)" /> \</p>
+
+`Redux` · `Realm` · `React Query` · `REST APIs` · `Biometrics` · `OCR` · `Offline-first Architecture`
+
+## EXPERIENCE
 
 ### Associate Engineer — Tebillion Systems
 
-_October 2024 – November 2026_
+\<sub>November 2024 — November 2026\</sub>
 
-Worked on a production React Native CRM application.
+Contributed to the development and maintenance of a production CRM mobile application built with React Native and TypeScript.
 
-Key contributions:
+| Area                    | Work                                                                |
+| ----------------------- | ------------------------------------------------------------------- |
+| Mobile Development      | Feature development and application maintenance                     |
+| State & Data            | Redux, Realm and local data caching                                 |
+| API Integration         | REST API integration and error handling                             |
+| Native Integrations     | Biometrics, OCR, maps and location                                  |
+| Application Engineering | Dynamic forms, offline-first workflows and performance optimization |
 
-- Developed and maintained cross-platform mobile application features.
-- Built reusable components and dynamic form functionality.
-- Worked with Redux and Realm for state management and local data persistence.
-- Implemented offline-first data handling.
-- Integrated REST APIs and native mobile capabilities.
-- Worked on OCR, biometric authentication, maps and location integrations.
-- Investigated production issues and improved application performance.
+## SELECTED PROJECTS
 
----
+\<table> \<tr> \<td width="50%" valign="top"> \<h3>Employee Management System\</h3> \<p>\<sub>JAVA · SPRING BOOT · REACT · MYSQL\</sub>\</p> A full-stack employee management application with role-based access and employee lifecycle workflows. \<ul> \<li>Role-based access for Admin, HR, Manager and Employee\</li> \<li>Employee, department and designation management\</li> \<li>Attendance and leave management\</li> \<li>Authentication and session management\</li> \<li>Responsive interface and validations\</li> \</ul> \<p>\<img src="[https://img.shields.io/badge/AI--ASSISTED%20DEVELOPMENT-8B5CF6?style=flat-square](https://img.shields.io/badge/AI--ASSISTED%20DEVELOPMENT-8B5CF6?style=flat-square)" />\</p> \</td> \<td width="50%" valign="top"> \<h3>Transaction Ledger\</h3> \<p>\<sub>PYTHON · FASTAPI · REACT · POSTGRESQL\</sub>\</p> A full-stack application for managing accounts and tracking financial transactions. \<ul> \<li>Account and transaction management\</li> \<li>Account-specific transaction history\</li> \<li>Authentication and ownership protection\</li> \<li>Duplicate reference validation\</li> \<li>Automated tests and CI/CD\</li> \</ul> \<p>\<img src="[https://img.shields.io/badge/AI--ASSISTED%20DEVELOPMENT-8B5CF6?style=flat-square](https://img.shields.io/badge/AI--ASSISTED%20DEVELOPMENT-8B5CF6?style=flat-square)" />\</p> \</td> \</tr> \</table>
 
-## 🚀 Personal Projects
+\<p align="center"> \<sub>AI-assisted development refers to the development workflow, not AI-powered features within these applications.\</sub> \</p>
 
-### Employee Management System
+## GITHUB ACTIVITY
 
-**Java | Spring Boot | React | TypeScript | MySQL**
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=tushar-kadam-n&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=A5B4FC&icon_color=818CF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=tushar-kadam-n&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=A5B4FC&icon_color=818CF8&text_color=CBD5E1)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tushar-kadam-n&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=A5B4FC&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=tushar-kadam-n&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=A5B4FC&text_color=CBD5E1)" />
+\</p>
 
-A full-stack employee management application featuring role-based access, employee lifecycle management, departments, designations, attendance, leave management and authentication.
+\<p align="center">
+&#x20; \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=tushar-kadam-n&theme=tokyonight&hide_border=true&background=0B1020&ring=818CF8&fire=818CF8&currStreakLabel=A5B4FC](https://github-readme-streak-stats.herokuapp.com/?user=tushar-kadam-n&theme=tokyonight&hide_border=true&background=0B1020&ring=818CF8&fire=818CF8&currStreakLabel=A5B4FC)" />
+\</p>
 
-### Transaction Ledger
+## EDUCATION & ACHIEVEMENTS
 
-**Python | FastAPI | React | PostgreSQL | SQLAlchemy**
+**B.E. — Electronics and Computer Science**
+Rizvi College of Engineering · 2024 · CGPA 9.28
 
-A full-stack financial transaction management application featuring account management, transaction tracking, validation, authentication and account-specific transaction history.
-
----
-
-## 🤖 Working with AI
-
-I actively incorporate AI into my development workflow.
-
-My approach is to use AI as a development assistant rather than blindly relying on generated code.
-
-I use AI tools to:
-
-- Explore implementation approaches and technical solutions.
-- Accelerate development of application features.
-- Understand unfamiliar frameworks and technologies.
-- Investigate bugs and analyze existing code.
-- Generate and improve test cases.
-- Review generated implementations and validate their correctness.
-
-I believe effective AI-assisted development requires strong fundamentals, critical thinking, code understanding and independent validation.
+- **220+** problems solved on LeetCode
+- Microsoft Azure AI Fundamentals
 
 ---
 
-## 🎓 Education & Achievements
+\<p align="center">
+&#x20; \<a href="[https://tushar-kadam-n.github.io/](https://tushar-kadam-n.github.io/)">
+&#x20; \<img src="[https://img.shields.io/badge/EXPLORE%20PORTFOLIO-6366F1?style=for-the-badge](https://img.shields.io/badge/EXPLORE%20PORTFOLIO-6366F1?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/tushar-kadam-n](https://linkedin.com/in/tushar-kadam-n)">
+&#x20; \<img src="[https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-334155?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-334155?style=for-the-badge&logo=linkedin&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-- **Bachelor of Engineering** — Electronics and Computer Science
-- Rizvi College of Engineering, University of Mumbai
-- Graduated: May 2024
-- CGPA: 9.28
-- Solved 220+ problems on LeetCode.
-- Microsoft Azure AI Fundamentals.
-
----
-
-## 📫 Connect With Me
-
-- **LinkedIn:** https://linkedin.com/in/tushar-kadam-n
-- **GitHub:** https://github.com/tushar-kadam-n
-- **Portfolio:** https://tushar-kadam-n.github.io/
-- **Email:** tushar.kadam.n@gmail.com
-
----
-
-_Always learning, building and exploring better ways to engineer software._
+\<p align="center">
+&#x20; \<sub>Building thoughtfully. Learning continuously. Engineering with purpose.\</sub>
+\</p>
